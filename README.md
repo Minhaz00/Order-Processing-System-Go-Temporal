@@ -88,12 +88,14 @@ make clean          # Clean up everything
 
 ## Documentation
 
-- [Architecture Overview](Docs/01-Architecture.md)
-- [Setup Guide](Docs/02-Setup-Guide.md) 
-- [Workflow Flows](Docs/03-Workflow-Flows.md)
-- [API Endpoints](Docs/05-API-Endpoints.md)
-- [Deployment](Docs/06-Deployment-Guide.md)
-- [Troubleshooting](Docs/07-Troubleshooting.md)
+- [Architecture Overview](./Docs/01_architecture_doc.md)
+- [Setup Guide](Docs/02_setup_doc.md) 
+- [Workflow Flows](Docs/03_workflow_flows_doc.md)
+- [Code Structure](Docs/04_code_structure_doc.md)
+- [API Endpoints](Docs/05_api_endpoints_doc.md)
+- [Deployment](Docs/06_deployment_doc.md)
+- [Troubleshooting](Docs/07_troubleshooting_doc.md)
+- [Postman Collection JSON](Docs/postman_collection.json)
 
 ## Requirements
 
