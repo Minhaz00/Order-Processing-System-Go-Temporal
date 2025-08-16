@@ -1,0 +1,96 @@
+{
+  "info": {
+    "name": "Temporal POC API",
+    "description": "Test collection for Temporal Order Processing POC",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Health Check",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8000/health",
+          "host": ["localhost"],
+          "port": "8000",
+          "path": ["health"]
+        }
+      }
+    },
+    {
+      "name": "Get Laptop Inventory",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8000/api/v1/inventory/PROD001",
+          "host": ["localhost"],
+          "port": "8000",
+          "path": ["api", "v1", "inventory", "PROD001"]
+        }
+      }
+    },
+    {
+      "name": "Create Order - Laptop",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"user_id\": \"user123\",\n  \"product_id\": \"PROD001\",\n  \"quantity\": 1\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8000/api/v1/orders",
+          "host": ["localhost"],
+          "port": "8000",
+          "path": ["api", "v1", "orders"]
+        }
+      }
+    },
+    {
+      "name": "Get All Orders",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8000/api/v1/orders",
+          "host": ["localhost"],
+          "port": "8000",
+          "path": ["api", "v1", "orders"]
+        }
+      }
+    },
+    {
+      "name": "Get Order Status",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8000/api/v1/orders/{{order_id}}/status",
+          "host": ["localhost"],
+          "port": "8000",
+          "path": ["api", "v1", "orders", "{{order_id}}", "status"]
+        }
+      }
+    },
+    {
+      "name": "Get Workflow Status",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8000/api/v1/workflows/{{workflow_id}}",
+          "host": ["localhost"],
+          "port": "8000",
+          "path": ["api", "v1", "workflows", "{{workflow_id}}"]
+        }
+      }
+    }
+  ]
+}
